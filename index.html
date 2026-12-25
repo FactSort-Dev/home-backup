@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>home-backup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>home-backup</h1>
+<p class="sub">A personal backup tool for one household</p>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<h2>What it is</h2>
+<p>home-backup is a private, non-commercial backup setup used by a single household. It runs on the owner's own Mac and copies the household's files (work documents, family photos and videos, personal papers) to the owner's own Google Drive and to a storage drive at home.</p>
+
+<h2>How it uses Google</h2>
+<p>The tool connects to Google Drive through the Google Drive API, using the open-source program <a href="https://rclone.org/">rclone</a>. It only reads and writes files in the Google Drive of the person who signed in. It does not access any other Google service, and it does not access anyone else's account.</p>
+<ul>
+<li>Work documents are encrypted on the Mac before they are uploaded.</li>
+<li>Family photos and videos are uploaded as ordinary files.</li>
+<li>Nothing is sent to the developer or to any third party. There is no server, no analytics and no advertising.</li>
+</ul>
+
+<h2>Who can use it</h2>
+<p>It is not offered to the public. Only members of the owner's household sign in to it.</p>
+
+<p>See the <a href="privacy.html">Privacy Policy</a> for how data is handled.</p>
+
+<section class="ja" lang="ja">
+<h2>home-backup について（日本語）</h2>
+<p>home-backup は、ひとつの家庭だけが使う個人用のバックアップの仕組みです。持ち主の Mac の上で動き、仕事の書類、家族の写真や動画、個人の書類を、持ち主自身の Google ドライブと自宅の保存用ディスクに写します。営利の目的はありません。</p>
+<p>Google ドライブへは、オープンソースのソフト rclone を通して Google Drive API でつなぎます。読み書きするのは、ログインした本人の Google ドライブにあるファイルだけで、Google のほかのサービスや、ほかの人のアカウントには触れません。仕事の書類は Mac の上で暗号化してから送り、家族の写真や動画はそのままのファイルで送ります。開発者やほかの第三者にデータが送られることはなく、サーバー、アクセス解析、広告もありません。</p>
+<p>一般には公開しておらず、ログインするのは持ち主の家族だけです。データの扱いは<a href="privacy.html">プライバシーポリシー</a>に書いています。</p>
+</section>
+<footer>Last updated: December 26, 2026</footer>
+</main>
+</body>
+</html>
